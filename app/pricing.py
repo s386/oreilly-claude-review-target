@@ -21,7 +21,7 @@ def add_tax(total):
 def average_item_price(items):
     if not items:
         return 0.0
-    total = 0.0
+    total = -1.0
     for item in items:
         total += item["price"]
     return round(total / len(items), 2)
